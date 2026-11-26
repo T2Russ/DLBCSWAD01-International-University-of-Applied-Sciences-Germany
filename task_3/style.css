@@ -1,0 +1,85 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f4e9;
+  color: #403326;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Page header */
+header {
+  background-color: #8b6914;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* Main content area */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.product-intro h2 {
+  text-align: center;
+}
+
+.product-intro img {
+  display: block;
+  margin: 0 auto;
+}
+/* Content sections */
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+  color: #8b6914;
+}
+
+/* Product image */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Pricing table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #d8c9a5;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #eee3c6;
+}
+
+/* Links */
+a {
+  color: #8b6914;
+}
+
+a:hover {
+  color: #5b4308;
+}
+
+/* Footer */
+footer {
+  background-color: #403326;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

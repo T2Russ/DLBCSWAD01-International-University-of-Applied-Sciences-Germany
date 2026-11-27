@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vue Two-Way Data Binding</title>
+</head>
+<body>
+
+  <div id="app">
+    <h1>Two-Way Data Binding</h1>
+
+    <label for="message">Enter your message:</label>
+    <input id="message" type="text" v-model="message">
+
+    <h2>Live preview</h2>
+    <p>{{ message }}</p>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+  <script>
+    const { createApp, ref } = Vue;
+
+    createApp({
+      setup() {
+        const message = ref("Welcome to our website!");
+
+        return {
+          message
+        };
+      }
+    }).mount("#app");
+  </script>
+
+</body>
+</html>

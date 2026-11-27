@@ -30,6 +30,15 @@ main {
   display: block;
   margin: 0 auto;
 }
+
+.product-details h2 {
+  text-align: center;
+}
+
+.product-details img {
+  display: block;
+  margin: 0 auto;
+}
 /* Content sections */
 section {
   background-color: white;
@@ -81,5 +90,5 @@ footer {
   background-color: #403326;
   color: white;
   text-align: center;
-  padding: 15px;
+  padding: 15 px;
 }

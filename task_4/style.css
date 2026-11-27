@@ -1,0 +1,52 @@
+
+"/* General page styling */
+body {
+  background-color: #f7ebd5;
+  color: #68482e;
+  font-family: Arial, sans-serif;
+}
+
+/* Header styling */
+header h1 {
+  color: #68482e;
+  font-weight: bold;
+}
+
+header p {
+  color: #647653;
+  font-size: 1.3rem;
+}
+
+/* Product images */
+.product-image {
+  height: 240px;
+  object-fit: cover;
+}
+
+/* Product cards */
+.card {
+  background-color: #fffdf8;
+  border: 1px solid #e9d9b8;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Product titles */
+.card-title {
+  color: #647653;
+  font-weight: bold;
+}
+
+/* Product descriptions */
+.card-text {
+  color: #68482e;
+  line-height: 1.6;
+}
+
+/* Footer */
+footer {
+  background-color: transparent
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

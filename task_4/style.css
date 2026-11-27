@@ -1,5 +1,4 @@
-
-"/* General page styling */
+/* General page styling */
 body {
   background-color: #f7ebd5;
   color: #68482e;
@@ -45,8 +44,8 @@ header p {
 
 /* Footer */
 footer {
-  background-color: transparent
-  color: white;
+  background-color: transparent;
+  color: 68482e;
   text-align: center;
   padding: 15px;
 }
